@@ -1,0 +1,9 @@
+# Streamlit secrets（APIキー漏洩防止）
+.streamlit/secrets.toml
+
+# Python / 仮想環境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
